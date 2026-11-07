@@ -95,8 +95,11 @@ alarm every time.
 | webapp-testing | anthropics/skills | `b9e19e6f` · 2026-04-20 |
 | programmatic-seo | LeoYeAI/openclaw-marketing-skills | `f2d46007` · 2026-03-17 (adopted as authored, aggregator source, scale clause + file write note, see UPSTREAM.md) |
 | seo-audit | LeoYeAI/openclaw-marketing-skills | `f2d46007` · 2026-03-17 (adopted as authored, aggregator source, scale clause + file write note, see UPSTREAM.md) |
-| programmatic-seo | LeoYeAI/openclaw-marketing-skills | `f2d46007` · 2026-03-17 (adopted as authored, aggregator source, scale clause + file write note, see UPSTREAM.md) |
-| agent-e2e-testing, comment-writer, executing-plans, finishing-a-development-branch, github-actions-templates, git-advanced-workflows, interface-design, nodejs-best-practices, receiving-code-review, secrets-management, shell-bootstrap, skill-updates, systematic-debugging, test-driven-development, verification-before-completion, using-git-worktrees, writing-plans | authored here — no upstream | — |
+| git-advanced-workflows | wshobson/agents | `be57c0b2` · 2026-05-22 |
+| gentleman-cognitive-doc-design | Gentleman-Programming/gentle-shell | `6451f33c` · 2026-08-25 |
+| gentleman-ui-design | Gentleman-Programming/gentle-shell | `22515f4b` · 2026-11-04 |
+| gentleman-tui-design | Gentleman-Programming/gentle-shell | `5b06d8b5` · 2026-11-03 |
+| agent-e2e-testing, comment-writer, executing-plans, finishing-a-development-branch, github-actions-templates, interface-design, nodejs-best-practices, receiving-code-review, secrets-management, shell-bootstrap, skill-updates, systematic-debugging, test-driven-development, verification-before-completion, using-git-worktrees, writing-plans | authored here — no upstream | — |
 
 ## Deliberately not here
 

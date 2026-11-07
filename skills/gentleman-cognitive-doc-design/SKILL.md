@@ -1,11 +1,10 @@
 ---
-name: cognitive-doc-design
-description: "Trigger: writing guides, READMEs, RFCs, onboarding, architecture, review-facing docs. Design docs that reduce cognitive load with six patterns, a default shape, and PR/review tips."
+name: gentleman-cognitive-doc-design
+description: "Design docs that reduce cognitive load. Trigger: writing guides, READMEs, RFCs, onboarding, architecture, or review-facing docs."
 license: Apache-2.0
 metadata:
-  author: https://github.com/albertopo94
+  author: gentleman-programming
   version: "1.0"
-  provenance: "Adopted 2026-10-13 from Gentleman-Programming/gentle-ai skills/cognitive-doc-design @ bfde8372 (2026-05-07). Content is general documentation methodology; no canonical upstream to track. Adopted as authored."
 ---
 
 ## When to Use
