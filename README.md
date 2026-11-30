@@ -149,4 +149,5 @@ mixing them into `skills/` or `External Skills of Interest`.
 | Tool / Repo | Category | Agent Integration | When to Use |
 |---|---|---|---|
 | [meta/astryx](https://github.com/meta/astryx) | Design system (React 19+ / StyleX, Beta, 34k★) | `@astryxdesign/cli` (`npx @astryxdesign/cli init` writes agent docs; ships a thin CLI-wrapper plugin skill) | Building React 19+ apps where you want Meta's 150+ accessible components, 7 themes, swizzling, and CLI-driven scaffolding |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | AI code review CLI (Go, Apache-2.0, 57k★) | `ocr` CLI (`@alibaba-group/open-code-review`, Git >= 2.41) + `npx skills add alibaba/open-code-review` (`open-code-review` native / `open-code-review-delegate` host-agent mode) | Line-level Git diff reviews (`ocr review`) or full-file/directory audits (`ocr scan`) with built-in multi-language rulesets (NPE, thread-safety, XSS, SQLi) and deterministic pipeline guardrails |
 
